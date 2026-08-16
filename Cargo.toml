@@ -2,6 +2,7 @@
 resolver = "2"
 members = [
   "crates/aegisflow-core",
+  "crates/aegisflow-service",
   "crates/aegisflow-cli",
 ]
 
